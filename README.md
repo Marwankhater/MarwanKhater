@@ -38,7 +38,8 @@ You can try live demos of these systems, with sample data, on my portfolio: **[m
 **[Enterprise RAG engine](https://github.com/Marwankhater/enterprise-rag-engine)**
 Answers questions from company documents and a sales database together, using only what the person
 asking is allowed to see. Hybrid vector and keyword search in PostgreSQL, a cross-encoder reranker, and
-a LangGraph agent that checks its evidence and verifies its claims before answering.
+a LangGraph agent that checks its evidence and verifies its claims before answering. End to end, Ragas
+faithfulness is 0.93 with no access leaks, and an evaluation gate runs in CI.
 
 **[OdooBot AI](https://github.com/Marwankhater/AI_bot_for_odoo16)**
 An LLM agent inside Odoo Discuss. You chat with it and it creates quotations, purchase orders and
