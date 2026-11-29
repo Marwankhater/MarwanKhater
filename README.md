@@ -42,7 +42,7 @@ a LangGraph agent that checks its evidence and verifies its claims before answer
 
 **[OdooBot AI](https://github.com/Marwankhater/AI_bot_for_odoo16)**
 An LLM agent inside Odoo Discuss. You chat with it and it creates quotations, purchase orders and
-customers, asking you to confirm before it writes anything. 75 automated tests in CI. Odoo 16, LLaMA 3.3 70B on Groq, Python.
+customers, asking you to confirm before it writes anything. 84 automated tests in CI. Odoo 16, LLaMA 3.3 70B on Groq, Python.
 
 **[Restaurant Reservation Assistant](https://github.com/Marwankhater/restaurant_Chatbot_assistant)**
 A Rasa chatbot that books tables in Arabic and checks availability in SQLite.
