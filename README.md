@@ -11,7 +11,6 @@ WhatsApp and phone calls.
 <p>
   <a href="https://marwankhater.github.io/"><img src="https://img.shields.io/badge/Portfolio_and_live_demos-C9A55F?style=for-the-badge&logoColor=10161F" alt="Portfolio and live demos"></a>
   <a href="https://marwankhater.github.io/assets/Marwan_Khater_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-1E3A5F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV (PDF)"></a>
-  <a href="https://marwankhater.github.io/assets/Marwan_Khater_CV_AI_ML.pdf"><img src="https://img.shields.io/badge/CV-AI%2FML-1E3A5F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV, AI/ML (PDF)"></a>
   <a href="https://www.linkedin.com/in/marwan-khater-811660219/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:marwanashraf410@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://wa.me/201202853088"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
@@ -23,11 +22,12 @@ Client code stays private, so each system has a live demo with sample data on my
 
 | System | Result | Try it |
 |---|---|---|
-| **Supermarket chain ERP on Odoo 19** | HR, attendance and payroll live for 137 staff across 9 branches and a head office. Fingerprint devices in every branch feed payroll, and each branch sees only its own staff. | [Demo](https://marwankhater.github.io/demos/supermarket-erp/) · [Case study](https://marwankhater.github.io/case-studies/supermarket-erp/) |
-| **WhatsApp agent for management** | Managers ask about a branch’s figures and get the answer from the ERP, with a morning summary and anomaly alerts. | [Demo](https://marwankhater.github.io/demos/management-agent/) |
+| **Supermarket chain ERP on Odoo 19** | HR, attendance and payroll live for 186 staff across 9 branches and a head office. Fingerprint devices in every branch feed payroll, and each branch sees only its own staff. | [Demo](https://marwankhater.github.io/demos/supermarket-erp/) · [Case study](https://marwankhater.github.io/case-studies/supermarket-erp/) |
+| **WhatsApp agent for management** | Managers ask about a branch’s figures and get the answer from the ERP, with a morning summary and anomaly alerts. | [Demo](https://marwankhater.github.io/demos/management-agent/) · [Case study](https://marwankhater.github.io/case-studies/management-agent/) |
 | **Restaurant ordering agent** | Takes customer orders on WhatsApp in plain Arabic and sends the confirmed order to the kitchen. | [Demo](https://marwankhater.github.io/demos/restaurant-agent/) |
 | **Booking and voice agents** | Book customers into free slots in the ERP, and talk with callers in Egyptian Arabic. | [Booking](https://marwankhater.github.io/demos/booking-agent/) · [Voice](https://marwankhater.github.io/demos/voice-agent/) |
-| **Manufacturer ERP on Odoo 19** | Payroll and quality control, with GPS tracking for the delivery fleet in its first phase. | |
+| **Manufacturer ERP on Odoo 19** | Production at outside factories, with every batch held until quality passes it, plus field sales, payroll and full accounting. | [Demo](https://marwankhater.github.io/demos/manufacturer-erp/) |
+| **MK CRM** | My own product: a CRM for teams that sell on WhatsApp. It takes the customer's details from the chat, and a person approves each one. | [Demo](https://marwankhater.github.io/demos/mk-crm/) · [Case study](https://marwankhater.github.io/case-studies/mk-crm/) |
 
 ### Open source
 
@@ -46,7 +46,8 @@ My graduation project, graded Excellent. MTCNN face detection and a fine-tuned C
 with a per-video AUC of 0.967 on held-out DFDC videos.
 
 **[Restaurant reservation assistant](https://github.com/Marwankhater/restaurant_Chatbot_assistant)**
-A Rasa chatbot that books tables in Arabic and checks availability in SQLite.
+A Rasa 3 assistant that books, looks up and cancels tables in Arabic, Egyptian dialect included. Intent accuracy 0.918 on held-out
+sentences.
 
 ### Tools I use most
 
