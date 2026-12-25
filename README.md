@@ -25,7 +25,7 @@ Client code stays private, so each system has a live demo with sample data on my
 | **Supermarket chain ERP on Odoo 19** | HR, attendance and payroll live for 186 staff across 9 branches and a head office. Fingerprint devices in every branch feed payroll, and each branch sees only its own staff. | [Demo](https://marwankhater.github.io/demos/supermarket-erp/) · [Case study](https://marwankhater.github.io/case-studies/supermarket-erp/) |
 | **WhatsApp agent for management** | Managers ask about a branch’s figures and get the answer from the ERP, with a morning summary and anomaly alerts. | [Demo](https://marwankhater.github.io/demos/management-agent/) · [Case study](https://marwankhater.github.io/case-studies/management-agent/) |
 | **Restaurant ordering agent** | Takes customer orders on WhatsApp in plain Arabic and sends the confirmed order to the kitchen. | [Demo](https://marwankhater.github.io/demos/restaurant-agent/) |
-| **Booking and voice agents** | Book customers into free slots in the ERP, and talk with callers in Egyptian Arabic. | [Booking](https://marwankhater.github.io/demos/booking-agent/) · [Voice](https://marwankhater.github.io/demos/voice-agent/) |
+| **Booking and voice agents** | Book customers into free slots in the ERP, and take restaurant phone orders in Egyptian Arabic, through to the kitchen and delivery. | [Booking](https://marwankhater.github.io/demos/booking-agent/) · [Voice](https://marwankhater.github.io/demos/voice-agent/) |
 | **Manufacturer ERP on Odoo 19** | Production at outside factories, with every batch held until quality passes it, plus field sales, payroll and full accounting. | [Demo](https://marwankhater.github.io/demos/manufacturer-erp/) |
 | **MK CRM** | My own product: a CRM for teams that sell on WhatsApp. It takes the customer's details from the chat, and a person approves each one. | [Demo](https://marwankhater.github.io/demos/mk-crm/) · [Case study](https://marwankhater.github.io/case-studies/mk-crm/) |
 
@@ -34,12 +34,17 @@ Client code stays private, so each system has a live demo with sample data on my
 **[Enterprise RAG engine](https://github.com/Marwankhater/enterprise-rag-engine)**
 Answers questions from company documents and a sales database together, using only what the person
 asking is allowed to see. Hybrid vector and keyword search in PostgreSQL, a cross-encoder reranker, and
-a LangGraph agent that checks its evidence before answering. Ragas faithfulness 0.96 with no access
-leaks, and an evaluation gate in CI.
+a LangGraph agent that checks its evidence before answering. Ragas faithfulness 0.93–0.96 with no access
+leaks, and an evaluation gate in CI. Streamed answers, a semantic cache scoped by permissions, and
+OpenTelemetry tracing that works with Langfuse.
 
 **[OdooBot AI](https://github.com/Marwankhater/AI_bot_for_odoo16)**
 An LLM agent inside Odoo Discuss. You chat with it and it creates quotations, purchase orders and
 customers, and it asks you to confirm before it writes anything. Odoo 16 and Python, tested in CI.
+
+**[View only access for Odoo](https://github.com/Marwankhater/odoo-view-only-access)**
+One Odoo 19 role that opens every app and reads every record, and is refused when it tries to create,
+change, delete or export. For auditors, owners and reviewers, tested in CI.
 
 **[Deepfake detection](https://github.com/Marwankhater/DEEP-FAKE-DETECTION)**
 My graduation project, graded Excellent. MTCNN face detection and a fine-tuned CNN (EfficientNet-B0),
